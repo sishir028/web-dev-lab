@@ -1,0 +1,1 @@
+This repo is made for the lab assignments of Web Application Technology
