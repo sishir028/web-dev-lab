@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form">
+            <h2 class="form_record">student registration form</h2>
+            
+            <div class="intro">
+            <img src="logo2.png">
+            <p class="dear">Dear students, please fill up the form carefully </p>
+                </div>
+            <form class="student_registration">
+                <div class="hero">
+                <div class="input">
+                    <label for="name">name</label>
+                    <input type="text" placeholder="enter your name" name="name" id="name">
+                </div>
+                <div class="input">
+                    <label for="email">email</label>
+                    <input type="email" placeholder="enter you email" name="email" id="email">
+                </div>
+                <div class="input">
+                    <label for="age">age</label>
+                    <input type="number" placeholder="enter your age" name="age" id="age">
+                </div>
+          
+
+
+                <div class="input">
+                    <span>please check the subjects you love studying</span>
+                  
+                    <input type="checkbox" id="web" name="subjects" value="web">
+                    <label for="web">Web Application Technology</label><br>
+
+                    <input type="checkbox" id="data_science" name="subjects" value="data_science">
+                    <label for="data_science">Advanced Data Science</label><br>
+
+                    <input type="checkbox" id="database" name="subjects" value="database">
+                    <label for="database">Database Management System</label><br>
+
+                    <input type="checkbox" id="coa" name="subjects" value="coa">
+                    <label for="coa">Computer Organization and Architecture</label><br>
+                </div>
+                <div class="input">
+                    <span>
+                        Select your gender
+                    </span>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">female</label>
+                    <input type="radio" id="others" name="gender" value="others">
+                    <label for="others">others</label>
+                </div>
+                <div class="input">
+                    <label for="password">password</label>
+                    <input type="password" placeholder="enter your password" name="password" id="password">
+                </div>
+                <div class="input">
+                    <span>write your message to us</span>
+                    <textarea id="message" name="message" rows="5" cols="0" placeholder="Enter your message here..."></textarea>
+
+                </div>
+                </div>
+                <button type="submit">Submit</button>
+
+
+
+            </form>
+            
+
+
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <br>
+    <h2 class="form_
+    record">Student Records</h2>
+    <table border="1" cellspacing="0" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Age</th>
+            <th>Subjects</th>
+            <th>Gender</th>
+            <th>Message</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Sishir Shrestha</td>
+            <td>sishir@gmail.com</td>
+            <td>22</td>
+            <td>Web, Database</td>
+            <td>Male</td>
+            <td>I love web development.</td>
+        </tr>
+
+        <tr>
+            <td>Ram Sharma</td>
+            <td>ram@gmail.com</td>
+            <td>20</td>
+            <td>Advanced Data Science, COA</td>
+            <td>Male</td>
+            <td>Looking forward to this course.</td>
+        </tr>
+    </tbody>
+</table>
+
+
+    
+</body>
+
+</html>
